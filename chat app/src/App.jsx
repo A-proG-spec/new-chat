@@ -80,12 +80,18 @@ const App = () => {
               onChange={e => setNewMessage(e.target.value)}
               placeholder="Type a message..."
             />
-            <button onClick={sendMessage}>Send</button>
+            <button onClick={sendMessage}>
+              <span className="material-icons">send</span>
+            </button>
+
           </div>
         </div>
       ) : (
         <div className='login-container'>
-          <button className='login-btn' onClick={handleGoogleLogin}>Login with Google</button>
+          <button className='login-btn' onClick={handleGoogleLogin}>
+            <span className="material-icons" style={{ marginRight: 8 }}></span>
+            Login with Google
+          </button>
         </div>
       )}
     </div>
